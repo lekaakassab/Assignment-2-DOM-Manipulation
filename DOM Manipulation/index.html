@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Example</title>
+    <style>
+        .bg-dark{
+            background-color:rgb(39, 192, 174);
+            color:white;
+        }
+
+        #my-form {
+        background: rgb(75, 209, 57);
+            padding:10px;
+        }
+
+        .btn{
+            background:rgb(195, 42, 182);
+            color:white;
+              padding:10px;
+        }
+    </style>
+</head>
+
+<body>
+
+<form    id="my-form" >
+    <h1>My Form</h1>
+    <input  type="text" >
+    <button     class="btn" >Submit</button>
+</form>
+
+<ul   class="items">
+    <li>Item a</li>
+       <li>Item b</li>
+    <li>Item c</li>
+</ul>
+
+<script>
+    let    b =document.querySelector(".btn")
+
+    b.addEventListener( "click" , function(e)   {
+        e.preventDefault( )
+
+     document.getElementById("my-form").style.background   ="red"
+
+ document.body.className ="bg-dark"
+
+     document.querySelector(".items").lastElementChild.innerHTML    ="<h1>Hello</h1>"
+    } )
+</script>
+
+</body>
+</html>
